@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beluma Danamanya</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-800">
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b">
+    <nav class="container flex items-center justify-between py-3">
+	  <div class="flex items-center gap-3">
+		<img src="img/logo1.png" alt="Company Logo" class="h-10 w-auto" />
+		<a href="#" class="font-semibold text-lg">Beluma Danamanya</a>
+	  </div>
+      <ul class="hidden md:flex gap-6">
+        <span id="changeName"></span>
+		<li><a class="hover:text-blue-600" href="#home">Home</a></li>
+        <li><a class="hover:text-blue-600" href="#about">About</a></li>
+        <li><a class="hover:text-blue-600" href="#product">Product</a></li>
+        <li><a class="hover:text-blue-600" href="#contact">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <section id="home" class="relative">
+      <div class="h-64 md:h-80 bg-cover bg-center"
+           style="background-image:url('https://images.pexels.com/photos/7321/sea-water-ocean-horizon.jpg?cs=srgb&dl=pexels-splash-of-rain-7321.jpg&fm=jpg');">
+      </div>
+      <div class="container -mt-12 md:-mt-16">
+        <div class="bg-white shadow rounded-2xl p-6 md:p-8">
+          <h1 class="text-2xl md:text-3xl font-semibold">
+            Hi <span id="hiName" class="text-blue-600">Guest</span>, Welcome to Beluma Danamanya
+          </h1>
+          <p class="mt-2 text-slate-600 italic">Your Ideas, Perfectly Written.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container mt-12">
+      <h2 class="text-xl md:text-2xl font-semibold">About the Company</h2>
+      <p class="mt-2 text-slate-600">
+        Beluma Danamanya is a professional writing service company dedicated to helping individuals, businesses, and organizations communicate their ideas with clarity, creativity, and impact. Founded with a vision to bridge the gap between ideas and expression, Beluma Danamanya specializes in delivering high-quality written content tailored to the unique needs of our clients. Our team consists of experienced writers, editors, and content strategists who are passionate about words and storytelling. Whether it is academic, business, or creative writing, we provide solutions that ensure every message resonates with its intended audience.
+      </p>
+    </section>
+
+    <section id="product" class="container mt-12">
+      <h2 class="text-xl md:text-2xl font-semibold">Our Products</h2>
+      <div class="mt-4 grid md:grid-cols-2 rows-2 gap-6">
+        <div class="bg-white rounded-2xl p-6 shadow">
+          <h3 class="font-medium">Academic Writing</h3>
+          <p class="mt-2 text-slate-600">
+            Assists students and researchers with academic documents such as essays, reports, theses, and journal articles. We ensure that all writing follows academic standards, proper citation, and clarity of thought.
+          </p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow">
+          <h3 class="font-medium">Creative Writing</h3>
+          <p class="mt-2 text-slate-600">
+            From storytelling to poetry, our creative writing services give life to ideas in imaginative ways. This includes short stories, scripts, and personal memoirs crafted with originality and style.
+          </p>
+        </div>
+		<div class="bg-white rounded-2xl p-6 shadow">
+          <h3 class="font-medium">Business Writing</h3>
+          <p class="mt-2 text-slate-600">
+            We provide professional documents tailored for corporate needs, including proposals, company profiles, reports, presentations, press releases, and email communications. Every piece of writing is designed to strengthen your professional image and brand.
+          </p>
+        </div>
+		<div class="bg-white rounded-2xl p-6 shadow">
+          <h3 class="font-medium">Content Writing</h3>
+          <p class="mt-2 text-slate-600">
+            Our content writing services cover blog articles, website copy, product descriptions, and social media posts. We specialize in SEO-friendly content that not only informs but also engages and attracts audiences online.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container mt-12 mb-16">
+      <h2 class="text-xl md:text-2xl font-semibold">Message Us</h2>
+      <p class="mt-2 text-slate-600">Please fill the form below.</p>
+
+      <form id="messageForm" class="mt-6 grid gap-4">
+		  <div>
+			<label for="name" class="block">Name</label>
+			<input id="name" name="name" type="text" class="border p-2 w-full" placeholder="Enter your name"/>
+		  </div>
+
+		  <div>
+			<label for="email" class="block">Email</label>
+			<input id="email" name="email" type="email" class="mt-1 w-full rounded border p-2"
+                 placeholder="you@example.com" />
+		  </div>
+
+		  <div>
+			<label for="message" class="block">Message</label>
+			<textarea id="message" name="message" rows="4" class="border p-2 w-full" placeholder="Message"></textarea>
+		  </div>
+
+		  <button type="submit" class="bg-blue-600 text-white px-4 py-2">Submit</button>
+	  </form>
+
+	  <div id="submittedBox" class="mt-6 border p-4 hidden">
+		<p><strong>Current time</strong>: <span id="out-time"></span></p>
+		<p><strong>Name</strong>: <span id="out-name"></span></p>
+		<p><strong>Email</strong>: <span id="out-email"></span></p>
+		<p><strong>Message</strong>: <span id="out-message"></span></p>
+	  </div>
+    </section>
+  </main>
+
+  <footer class="border-t">
+    <div class="container py-6 text-sm text-slate-500 text-center">
+      © <span id="year"></span> Beluma Danamanya. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
